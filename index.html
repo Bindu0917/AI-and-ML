@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI and ML Website</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: royalblue;
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            width: 100%;
+            height: 80px;
+            background-color: #ffdf70;
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        /* CIRCLE IMAGE */
+
+        .circle {
+            width: 70px;
+            height: 70px;
+            border: 4px solid white;
+            border-radius: 50%;
+            position: absolute;
+            left: 50px;
+            top: 5px;
+            overflow: hidden;
+            z-index: 2;
+        }
+
+        .circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* NAVBAR TITLE */
+
+        .brand {
+            color: black;
+            font-size: 28px;
+            font-weight: bold;
+            white-space: nowrap;
+            position: absolute;
+            left: 140px;
+        }
+
+        /* MENU BUTTON */
+
+        .menu-btn {
+            position: absolute;
+            right: 25px;
+            top: 15px;
+            background: transparent;
+            color: black;
+            border: none;
+            font-size: 35px;
+            cursor: pointer;
+        }
+
+        /* MENU LIST */
+
+        #menu {
+            position: absolute;
+            top: 80px;
+            right: 0;
+            width: 210px;
+            background-color: #ffdf70;
+            padding: 10px;
+            margin: 0;
+            z-index: 100;
+            list-style: none;
+        }
+
+        #menu[hidden] {
+            display: none !important;
+        }
+
+        #menu li {
+            padding: 13px;
+        }
+
+        #menu a {
+            color: black;
+            text-decoration: none;
+            font-size: 17px;
+            display: block;
+        }
+
+        #menu a:hover {
+            color: royalblue;
+        }
+
+        /* ALL CONTENT SECTIONS */
+
+        section {
+            display: none;
+            padding: 30px;
+            margin: 20px;
+            background-color: #f2f2f2;
+            border-radius: 10px;
+        }
+
+        section.show {
+            display: block;
+        }
+
+        /* HOME PAGE */
+
+        #home {
+            min-height: 75vh;
+            background-color: royalblue;
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: 0;
+        }
+
+        #home.show {
+            display: flex;
+        }
+
+        #home h1 {
+            color: white;
+            font-size: 38px;
+        }
+
+        #home p {
+            color: white;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        /* CONTENT HEADINGS */
+
+        section h2 {
+            color: #123c75;
+        }
+
+        section p,
+        section li {
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        /* MOBILE VIEW */
+
+        @media (max-width: 600px) {
+
+            .circle {
+                width: 70px;
+                height: 70px;
+                left: 15px;
+                top: 5px;
+            }
+
+            .brand {
+                font-size: 23px;
+                left: 95px;
+            }
+
+            .menu-btn {
+                right: 15px;
+            }
+
+            #home h1 {
+                font-size: 30px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <div class="navbar">
+
+        <div class="circle">
+            <img src="AIML.jpg.webp" alt="AI Image">
+        </div>
+
+        <div class="brand">
+            AI and ML
+        </div>
+
+        <button class="menu-btn" onclick="toggleMenu()">
+            ☰
+        </button>
+
+        <!-- NAVIGATION MENU -->
+
+        <ul id="menu" hidden>
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#characteristics">Characteristics</a></li>
+
+            <li><a href="#advantages">Advantages</a></li>
+
+            <li><a href="#disadvantages">Disadvantages</a></li>
+
+            <li><a href="#about">About</a></li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- HOME CONTENT -->
+
+    <section id="home" class="show">
+
+        <h1>Welcome to AI World</h1>
+
+        <p>
+            Explore the world of Artificial Intelligence
+            and Machine Learning.
+        </p>
+
+    </section>
+
+
+    <!-- CHARACTERISTICS -->
+
+    <section id="characteristics">
+
+        <h2>Characteristics of AI and ML</h2>
+
+        <ul>
+            <li>Learning: Machines learn from data and experience.</li>
+            <li>Reasoning: AI systems analyze information and make decisions.</li>
+            <li>Problem Solving: AI can solve complex problems.</li>
+            <li>Automation: AI performs tasks with less human involvement.</li>
+            <li>Prediction: ML predicts results based on previous data.</li>
+            <li>Adaptability: Systems can improve with new data and training.</li>
+        </ul>
+
+    </section>
+
+
+    <!-- ADVANTAGES -->
+
+    <section id="advantages">
+
+        <h2>Advantages of AI and ML</h2>
+
+        <ul>
+            <li>Reduces human effort and saves time.</li>
+            <li>Performs repetitive tasks automatically.</li>
+            <li>Processes large amounts of data quickly.</li>
+            <li>Improves accuracy in many tasks.</li>
+            <li>Helps in healthcare, education and business.</li>
+            <li>Provides useful predictions and recommendations.</li>
+        </ul>
+
+    </section>
+
+
+    <!-- DISADVANTAGES -->
+
+    <section id="disadvantages">
+
+        <h2>Disadvantages of AI and ML</h2>
+
+        <ul>
+            <li>High development and maintenance costs.</li>
+            <li>May reduce demand for some types of jobs.</li>
+            <li>Depends on large amounts of quality data.</li>
+            <li>Can produce incorrect or biased results.</li>
+            <li>Creates privacy and security concerns.</li>
+            <li>Lacks human emotions and real understanding.</li>
+        </ul>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <h2>About Artificial Intelligence and Machine Learning</h2>
+
+        <p>
+            Artificial Intelligence and Machine Learning are
+            important technologies in the modern world.
+            They are used in many fields to make work easier,
+            faster and more efficient.
+        </p>
+
+        <ul>
+            <li>Healthcare: Helps doctors analyze medical information.</li>
+            <li>Education: Supports personalized learning.</li>
+            <li>Business: Helps analyze data and customer needs.</li>
+            <li>Transportation: Supports smart navigation systems.</li>
+            <li>Technology: Used in virtual assistants and face recognition.</li>
+        </ul>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // OPEN AND CLOSE MENU
+
+        function toggleMenu() {
+
+            let menu = document.getElementById("menu");
+
+            menu.hidden = !menu.hidden;
+
+        }
+
+
+        // DISPLAY ONLY SELECTED CONTENT
+
+        const menuLinks = document.querySelectorAll("#menu a");
+
+        const sections = document.querySelectorAll("section");
+
+        menuLinks.forEach(function(link) {
+
+            link.addEventListener("click", function(event) {
+
+                event.preventDefault();
+
+                // HIDE ALL CONTENT
+
+                sections.forEach(function(section) {
+
+                    section.classList.remove("show");
+
+                });
+
+                // DISPLAY SELECTED CONTENT
+
+                const targetId = this.getAttribute("href");
+
+                const selectedContent = document.querySelector(targetId);
+
+                if (selectedContent) {
+
+                    selectedContent.classList.add("show");
+
+                }
+
+                // CLOSE MENU
+
+                document.getElementById("menu").hidden = true;
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
